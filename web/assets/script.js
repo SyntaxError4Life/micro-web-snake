@@ -1,5 +1,5 @@
 /*
- * === Code pour les couleurs du jeu ===
+ * ===== Code pour les couleurs du jeu =====
  */
 
 /* Récupère les éléments de la page */

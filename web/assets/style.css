@@ -18,6 +18,10 @@ body {
     line-height: 1.6;
     background: var(--blanc);
     color: var(--noir);
+
+    display: grid;
+    grid-template-rows: auto 1fr auto; /* (1fr) la ligne centrale prend la place restante */
+    min-height: 100vh;
 }
 
 header,
