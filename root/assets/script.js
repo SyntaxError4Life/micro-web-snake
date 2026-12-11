@@ -1,5 +1,6 @@
 /*
  * ===== Code pour les couleurs du jeu =====
+ * https://www.w3schools.com/howto/howto_js_rangeslider.asp
  */
 
 /* Récupère les éléments de la page */
