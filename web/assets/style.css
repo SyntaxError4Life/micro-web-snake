@@ -128,3 +128,17 @@ footer {
         margin: 0 auto;
     }
 }
+
+/* ===== Bouton Play ===== */
+
+#bouton {
+    width: 200px;
+    height: 100px;
+    background-color: var(--jaune);
+    padding: 20px;
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+    border-radius: 16%;
+    
+}
