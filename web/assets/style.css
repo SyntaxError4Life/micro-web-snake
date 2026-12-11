@@ -138,3 +138,11 @@ footer {
     border-radius: 16%;
     
 }
+ 
+/* LISTE */
+
+
+  li {
+    padding-left: 25px;   /* Espace pour laisser place à l'image */
+    margin-bottom: 5px;
+  }
