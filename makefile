@@ -5,8 +5,8 @@ EMCC     := emcc
 SRC      := src.c
 
 # Fichiers générés par Emscripten
-OUT_JS   := web/build/snake.js
-OUT_WASM := web/build/snake.wasm
+OUT_JS   := build/snake.js
+OUT_WASM := build/snake.wasm
 
 # Options de compilation
 EMFLAGS := \

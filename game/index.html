@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Micro Web Snake</title>
+        <link rel="stylesheet" href="../assets/style.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>Page du jeu</h1>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="section-jeu">
+                <form id="form">
+                    <label>A : <input type="number" id="a" value="0"></label>
+                    <label>B : <input type="number" id="b" value="0"></label>
+                    <button type="submit">Calculer</button>
+                </form>
+
+                <p>Resultat : <span id="result">-</span></p>
+                <script src="../build/add.js"></script> <!-- "../build/snake.js" -->
+            </section>
+
+            <section id="section-touches">
+                <h2>Les touches :</h2>
+                <button type="button" aria-label="Haut">▲</button>
+                <button type="button" aria-label="Bas">▼</button>
+                <button type="button" aria-label="Gauche">◀</button>
+                <button type="button" aria-label="Droite">▶</button>
+                <button type="button" aria-label="Start">Go</button>
+            </section>
+
+            <section id="section-couleurs">
+                <h2>Choix des couleurs :</h2>
+
+                <div class="ligne">
+                    <label for="barre-serpent">Couleur du serpent</label>
+                    <input type="range" id="barre-serpent" min="0" max="360" value="120">
+                    <span id="apercu-serpent" class="apercu"></span>
+                </div>
+
+                <div class="ligne">
+                    <label for="barre-pomme">Couleur de la pomme</label>
+                    <input type="range" id="barre-pomme" min="0" max="360" value="0">
+                    <span id="apercu-pomme" class="apercu"></span>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <h3>Pied de page...</h3>
+        </footer>
+
+        <script src="../assets/script.js"></script>
+    </body>
+</html>

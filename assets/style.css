@@ -1,0 +1,151 @@
+/* ===== Variables ===== */
+:root {
+    --noir  : #0e0e0e;
+    --jaune : #ffc400;
+    --blanc : #f4f1ea;
+}
+
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Base (mobile-first) ===== */
+body {
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+    background: var(--blanc);
+    color: var(--noir);
+
+    display: grid;
+    grid-template-rows: auto 1fr auto; /* (1fr) la ligne centrale prend la place restante */
+    min-height: 100vh;
+}
+
+header,
+footer {
+    background: var(--noir);
+    color: var(--blanc);
+    padding: 1rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+nav a {
+    color: var(--jaune);
+    text-decoration: none;
+}
+
+main {
+    padding: 1.5rem 1rem;
+}
+
+section {
+    margin-bottom: 1.5rem;
+}
+
+section h2 {
+    border-bottom: 2px solid var(--jaune);
+    padding-bottom: 0.3rem;
+    margin-bottom: 0.8rem;
+}
+
+/* ===== Images centrées ===== */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+footer {
+    text-align: center;
+}
+
+/* ===== Touches directionnelles ===== */
+#section-touches {
+    display: flex;
+    flex-wrap: wrap;         /* permet au titre de rester sur sa propre ligne */
+    justify-content: center; /* centre les boutons horizontalement */
+    gap: 0.5rem;             /* espace entre les boutons */
+}
+
+#section-touches h2 {
+    flex-basis: 100%;        /* le titre occupe toute la largeur */
+    margin-bottom: 0.8rem;
+}
+
+#section-touches button {
+    width: 3rem;
+    height: 3rem;
+    font-size: 1.2rem;
+    border: 2px solid var(--noir);
+    background: var(--blanc);
+    color: var(--noir);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#section-touches button:hover {
+    background: var(--jaune); /* accent au survol */
+}
+
+/* ===== Choix des couleurs ===== */
+#section-couleurs .ligne {
+    display: flex;
+    align-items: center;   /* aligne nom, barre et cadre sur la même hauteur */
+    gap: 0.8rem;           /* espace entre les éléments */
+    margin-bottom: 0.8rem;
+}
+
+#section-couleurs label {
+    min-width: 9rem;       /* largeur fixe pour que les barres s'alignent */
+}
+
+#section-couleurs input[type="range"] {
+    flex: 1;               /* la barre prend l'espace restant */
+}
+
+#section-couleurs .apercu {
+    width: 1.5rem;
+    height: 1.5rem;
+    border: 2px solid var(--noir);
+    border-radius: 4px;
+    flex-shrink: 0;        /* le cadre garde sa taille */
+}
+
+/* ===== Écrans plus larges ===== */
+@media (min-width: 768px) {
+    main {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+}
+
+/* ===== Bouton Play ===== */
+
+#bouton {
+    width: 200px;
+    height: 100px;
+    background-color: var(--jaune);
+    padding: 20px;
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+    border-radius: 16%;
+    
+}
+
+/* ===== Liste page principale ===== */
+
+li {
+    padding-left: 25px;   /* Espace pour laisser place à l'image */
+    margin-bottom: 5px;
+}
